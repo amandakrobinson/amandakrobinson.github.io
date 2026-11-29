@@ -1048,7 +1048,7 @@
     // On load, read the hash and show the right page
     function loadFromHash() {
         const hash = window.location.hash.replace('#', '');
-        const validPages = ['home', 'research', 'publications', 'people', 'media', 'contact'];
+        const validPages = ['home', 'publications', 'team', 'media', 'contact'];
         const pageToShow = validPages.includes(hash) ? hash : 'home';
         showPage(pageToShow, false);
     }
